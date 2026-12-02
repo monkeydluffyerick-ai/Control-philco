@@ -25,7 +25,7 @@ jobs:
           channel: "stable"
 
       - name: Generate Android project files
-        run: flutter create . --force --project-name controle_philco --org com.exemplo.controlephilco
+        run: flutter create . --project-name controle_philco --org com.exemplo.controlephilco
 
       - name: Build APK
         run: flutter build apk --release
@@ -35,4 +35,4 @@ jobs:
         with:
           name: controle-philco-apk
           path: build/app/outputs/flutter-apk/app-release.apk
-
+          
